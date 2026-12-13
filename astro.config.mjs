@@ -11,5 +11,9 @@ export default defineConfig({
   // Update this with your actual domain after deployment
   site: 'https://colorclip.mantisarts.com',
   integrations: [react(), tailwind()],
-  adapter: vercel()
+  adapter: vercel({
+    webAnalytics: {
+      enabled: true
+    }
+  })
 });
